@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Thummim</string>
+    <string name="app_subtitle">Scripture Reference Handler</string>
+
+    <string name="how_to_use_title">How to Use</string>
+    <string name="how_to_use_content">1. Select text containing scripture references\n2. Tap Share\n3. Choose Thummim\n4. Open in Gospel Library or copy</string>
+
+    <string name="custom_abbreviations_title">Custom Abbreviations</string>
+    <string name="custom_abbreviations_subtitle">Add custom abbreviations for scripture books</string>
+    <string name="hint_select_book">Select Book</string>
+    <string name="hint_new_abbreviation">New Abbreviation</string>
+    <string name="btn_add_abbreviation">Add Abbreviation</string>
+    <string name="btn_delete">Delete</string>
+    <string name="list_title_custom_abbreviations">Your Custom Abbreviations</string>
+    <string name="empty_state_no_abbreviations">No custom abbreviations yet</string>
+
+    <string name="test_section_title">Test Detection</string>
+    <string name="hint_test_input">Enter text with scripture references</string>
+    <string name="btn_test_detection">Test Detection</string>
+
+    <string name="test_no_results">No scripture references found</string>
+    <string name="test_results_found">Found %1$d reference(s):\n\n%2$s</string>
+</resources>
